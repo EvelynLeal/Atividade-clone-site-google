@@ -6,6 +6,4 @@ Por isso, é necessário estar conectado à internet para que as fotografias apa
 As imagens são carregadas diretamente das páginas de imagem do Unsplash. Para consultar
 as fotografias e as condições de uso, acesse https://unsplash.com/license.
 
-Se o professor exigir que as fotografias estejam salvas dentro desta pasta, será necessário
-baixá-las manualmente no site do Unsplash e atualizar os endereços src do HTML para:
-imagens/nome-da-fotografia.jpg
+
